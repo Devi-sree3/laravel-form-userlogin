@@ -24,6 +24,7 @@ class UserController extends Controller
         Userdetail::create($request->all());
 
         return redirect('/login')->with('success', 'Registration successful! Please login.');
+
     }
 
     // Show login form
